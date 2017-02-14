@@ -1,8 +1,8 @@
 # Subject List
-* Introduciton
- * Requirements
-* Selector Continuum = Part_1
- * how to use selector function
+* [Introduciton](https://github.com/smrsan76/SnakeJS/wiki/Introduction)
+ * [Requirements](https://github.com/smrsan76/SnakeJS/wiki/Introduction#requirements)
+* [Selector Continuum](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum) = Part_1
+ * [how to use selector function](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#how-to-use-selector-function)
  * commands
  * removing Elements
  * appendChild
