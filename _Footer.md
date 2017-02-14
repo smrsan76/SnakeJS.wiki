@@ -1,1 +1,1 @@
-Part 0: Introduction
+SnakeJS JavaScript Library Documentation
