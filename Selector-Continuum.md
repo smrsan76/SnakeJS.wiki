@@ -41,3 +41,40 @@ This returned array lets you put selector function in another selector function(
 According to this ability, it is not necessary to use nested arrays, because each nested selector function can select 2 other nested arrays. For using infinitely nested selector functions, you can use this code as an example:
 
 `S([".class", S(["#id", element1, S(S("#id"), [element2, ".class"])]), ... ]) ` and so on.
+
+## How to ordering selected elements
+To do this job, there is 2 usage modes:
+### Mode 1
+Put the ordering value (or **index**) in the second argument of selector. For example:
+
+`S(".class",index)`
+
+### Mode 2
+Put the ordering value in the last value of array. For example:
+
+`S([".class","#id",element,index])`
+
+### Types of index value
+* Number: selecting just an element
+ * 1,2,3, ...
+* Command String (**There is a $ sign at the first of it**): selecting one or multiple elements
+ * "$odd" or "$even" or "$first" or "$last" {Case-insensitive}
+
+#### Examples 1
+This code selects odd selected elements that they have "className" class.
+
+`S(".className","$OdD");`
+#### Examples 2
+This code selects even selected elements that they have "className" class.
+
+`S(".className","$eVEN");`
+#### Examples 3
+These codes select the first selected element that has "className" class.
+
+`S(".className",0);` OR `S(".className","$FIRST");`
+#### Examples 4
+These codes select the last selected element that has "className" class.
+
+`S(".className","$LAST");`
+
+# to be continued...
