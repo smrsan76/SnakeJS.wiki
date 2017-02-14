@@ -9,7 +9,7 @@ on the internet and I've got some helpful documents that they taught me how to b
 
 # About Me
 First of all, I should say that I'm _Persian_ and my full name is: Seyyed Mohammad Reza Seyyed Abolhasani Naddaf.
-I'm apologizing for my bad grammars in english language. However, I don't think that teaching for how to use this library has complications. My favorite languages are Java, JavaScript, and C++. I attempting to learn Java more than professional. But whatever I wanna learn about java, I would be forced to learn about JavaScript more and more, because all of my projects are in web programming.
+I'm apologizing for my bad grammars in english language. However, I don't think that teaching for how to use this library has complications. My favorite languages are Java, JavaScript, and C++. I attempting to learn some parts of Java EE more than professional. But whatever I wanna learn about java, I would be forced to learn about JavaScript more and more, because all of my projects are in web programming.
 
 # Requirements
 You could learn it so easier if you have learned about HTML, CSS, and JavaScript. At the beginning, download this library from here or download the compressed version from my website: [javaSnake.com](http://javaSnake.com)
