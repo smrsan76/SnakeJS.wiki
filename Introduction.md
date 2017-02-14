@@ -2,7 +2,7 @@
 Hello !
 I hope you'll use this library in your projects and contribute with me to develop it.
 ## Story
-The story was for about end of 2016 year. I just wanted to make a little function called "c$$". I made it to convert some difficult ways to easy ways for style in [JavaScript](https://javascript.com). This function was so long and had a bad algorithm for solving **JS** style problems despite it was the start point of SnakeJS library. After that, I thought that there is so many coding problems in JavaScript and it's famous library (["jQuery"](https://jQuery.com)) and I should have a collection of functions to keep them and use it in my own future projects. Finally I researched for:
+The story is for about end of 2016 year. I just wanted to make a little function called "c$$". I made it to convert some difficult ways to easy ways for style in [JavaScript](https://javascript.com). This function was so long and had a bad algorithm for solving **JS** style problems despite it was the start point of SnakeJS library. After that, I thought that there is so many coding problems in JavaScript and it's famous library (["jQuery"](https://jQuery.com)) and I should have a collection of functions to keep them and use it in my own future projects. Finally I researched for:
 > How to build my own library in JavaScript ?
 
 on the internet and I've got some helpful documents that they taught me how to build my own library in JS.
