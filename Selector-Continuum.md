@@ -52,7 +52,8 @@ According to this ability, it is not necessary to use nested arrays, because eac
 
 ```javascript
 S([".class", S(["#id", element1, S(S("#id"), [element2, ".class"])]), ... ])
-``` and so on.
+```
+and so on.
 
 ## How to ordering selected elements
 To do this job, there is 2 usage modes:
