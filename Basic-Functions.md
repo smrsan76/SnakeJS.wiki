@@ -16,6 +16,6 @@ S(".class").appendChild(elem);`
 This appendChild() function returns selected elements that they have "class" as their class name. If you wanna return appended elements, put a true value in the second argument of appendChild() function.
 
 `var elem = S("$new","div")[0];
-S(".class").appendChild(elem,true);/*After it, next functions effects on appended elements (_children_).*/`
+S(".class").appendChild(elem,true);/*After it, next functions effects on appended elements (children).*/`
 
 # to be continued
