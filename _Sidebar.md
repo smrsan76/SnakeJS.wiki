@@ -3,7 +3,7 @@
  * [Requirements](https://github.com/smrsan76/SnakeJS/wiki/Introduction#requirements)
 * [Selector Continuum](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum) = Part_1
  * [how to use selector function](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#how-to-use-selector-function)
- * commands
+ * [commands](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#commands)
 * Basic Functions
  * removing Elements
  * appendChild
