@@ -5,15 +5,15 @@
  * [how to use selector function](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#how-to-use-selector-function)
  * [commands](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#commands)
 * [Basic Functions](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions)
- * removing Elements
- * appendChild
- * before
- * after
- * html
- * text
- * val
- * each
- * get
+ * [removing Elements](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#removing-elements)
+ * [appendChild](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#appendchild)
+ * [before](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#before)
+ * [after](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#after)
+ * [html](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#html)
+ * [text](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#text)
+ * [val](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#val)
+ * [each](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#each)
+ * [get](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#get)
 
 * Styling
  * c$$
