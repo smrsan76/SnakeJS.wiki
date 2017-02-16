@@ -77,4 +77,32 @@ These codes select the last selected element that has "className" class.
 
 `S(".className","$LAST");`
 
-# to be continued...
+# Commands
+Every string commands, starts with "$". There are too many commands that they has defined in SnakeJS. You could define your own commands, too. but "how to develop commands of selector" is one of the latest tutorials. Commands are just a string that you could put them in the first argument of selector function to use it's abilities. Sometimes, commands could access to the second argument of selector function to get their required values. There is some builtin string commands that they are listed in a list below:
+* "$AJAX" >> To get an AJAX (XMLHttpRequest) Object.
+* "$about" >> To get specifications of a version of SnakeJS.
+* "$arr" >> To get an empty array.
+* "$reg" >> To get a regexp value
+* "$new" >> To get a new DOM-Element
+
+> Note: The command strings are case-insensitive
+
+### Examples Of Command Usage
+#### Usage Of "$new"
+
+`var div = S("$NEW","div"); //Instead of >> document.createElement("div");`
+
+#### Usage Of "$arr"
+
+`var arr = S("$Arr"); //Instead of >> [] OR new Array()`
+
+## What will have taught in the next page:
+* removing elements
+* appendChild
+* before
+* after
+* html
+* text
+* val
+* each
+* get
