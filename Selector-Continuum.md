@@ -75,7 +75,7 @@ S([".class","#id",element,index])
 * Number: selecting just an element
  * 1,2,3, ...
 * Command String (**There is a $ sign at the first of it**): selecting one or multiple elements
- * "$odd" or "$even" or "$first" or "$last" {Case-insensitive}
+ * "$odd" or `$even` or `$first` or `$last` {Case-insensitive}
 
 #### Examples 1
 This code selects odd selected elements that they have "className" class.
