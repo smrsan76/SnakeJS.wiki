@@ -4,6 +4,7 @@
 * [Selector Continuum](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum) = Part_1
  * [how to use selector function](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#how-to-use-selector-function)
  * commands
+* Basic Functions
  * removing Elements
  * appendChild
  * before
