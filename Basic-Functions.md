@@ -150,7 +150,7 @@ S(".selection").get(0);//The first selected element
 S(".selection")[0];//The first selected element, too
 ```
 
-## What will have learned in the next page:
+## What will have taught in the next page:
 * [c$$](https://github.com/smrsan76/SnakeJS/wiki/Styling#c)
 * [css](https://github.com/smrsan76/SnakeJS/wiki/Styling#css)
 * [realStyle](https://github.com/smrsan76/SnakeJS/wiki/Styling#realstyle)
