@@ -39,4 +39,34 @@ S(".selection").c$$("back GrouND-COL       or   :#009fff",{ display: "BLOCK", wi
 S(".selection").c$$("DIS PLAY:none",{ display:"block" });//The display will be equals to "NONE" !
 ```
 
-# to be continued
+# css
+This function is same as css() function in jQuery. It could just apply styles in object mode. For example:
+```javascript
+S(".selection").css({ property:"value" });//SnakeJS
+```
+Equals with
+```javascript
+$(".selection").css({ property:"value" });//jQuery
+```
+
+# realStyle
+Sometimes you are trying to get styles that they aren't written in style attribute of tags (or **Elements**). These styles should be gotten using this code in JavaScript:
+```javascript
+var elem = document.getElementById("ID");
+var realHeight = window.getComputedStyle(elem, null/*[pseudoElt]*/)
+                 .getPropertyValue("height");
+```
+The code above will save the final computed height in _realHeight_ variable. It means that if you have written different values for height property in several places, this code will show you the value that has effected on your document (or **window**).
+
+For this long codes there is a function called _realStyle_ in SnakeJS library that helps you get value of a property from just one function. For example: If you need to do the same job as the codes above in SnakeJS, use this codes below:
+```javascript
+S("#ID").realStyle("height", null/*pseudoElt*/);//Returns the real height of The FIRST selected elements.
+```
+> Note: realStyle function that used after selector function, returns just the real property of the **FIRST** selected elements. In next tutorials you will have learned how to change the selection to just one selected elements using indexer() function.
+
+## What will have taught in the next page:
+* attr
+* toggleAttr
+* addClass
+* removeClass
+* toggleClass
