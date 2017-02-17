@@ -151,6 +151,6 @@ S(".selection")[0];//The first selected element, too
 ```
 
 ## What will have learned in the next page:
-* c$$
-* css
-* realStyle
+* [c$$](https://github.com/smrsan76/SnakeJS/wiki/Styling#c)
+* [css](https://github.com/smrsan76/SnakeJS/wiki/Styling#css)
+* [realStyle](https://github.com/smrsan76/SnakeJS/wiki/Styling#realstyle)
