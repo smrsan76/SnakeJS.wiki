@@ -62,7 +62,7 @@ For this long codes there is a function called _realStyle_ in SnakeJS library th
 ```javascript
 S("#ID").realStyle("height", null/*pseudoElt*/);//Returns the real height of The FIRST selected elements.
 ```
-> Note: realStyle function that used after selector function, returns just the real property of the **FIRST** selected elements. In next tutorials you will have learned how to change the selection to just one selected elements using indexer() function.
+> Note: realStyle function that used after selector function, returns just the real property of the **FIRST** selected element. In next tutorials you will have learned how to change the selection to just one selected elements using indexer() function.
 
 ## What will have learned in the next page:
 * attr
