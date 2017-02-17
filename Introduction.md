@@ -15,6 +15,6 @@ I'm apologizing for my bad grammars in english language. However, I don't think 
 You could learn it so easier if you have learned about HTML, CSS, and JavaScript. At the beginning, download this library from here or download the compressed version from my website: [javaSnake.com](http://javaSnake.com)
 > Note: This website is not completed, yet.
 
-## What will have learned in the next page:
+## What will have taught in the next page:
 * [How to use the selector function](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#how-to-use-selector-function)
 * [Commands](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#commands)
