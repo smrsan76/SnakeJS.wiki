@@ -64,7 +64,7 @@ S("#ID").realStyle("height", null/*pseudoElt*/);//Returns the real height of The
 ```
 > Note: realStyle function that used after selector function, returns just the real property of the **FIRST** selected elements. In next tutorials you will have learned how to change the selection to just one selected elements using indexer() function.
 
-## What will have taught in the next page:
+## What will have learned in the next page:
 * attr
 * toggleAttr
 * addClass
