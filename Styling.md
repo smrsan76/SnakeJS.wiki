@@ -1,4 +1,4 @@
-In this page, you will learn everything about styles (**CSS**) in JavaScript.
+In this page, you will learn everything about styles (**CSS**) in SnakeJS.
 # c$$
 To apply your styles better in javascript, you could use c$$() function. This function has several modes of usage.
 ### Mode 1
