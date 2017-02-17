@@ -15,7 +15,7 @@
  * [each](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#each)
  * [get](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#get)
 
-* Styling
+* [Styling](https://github.com/smrsan76/SnakeJS/wiki/Styling)
  * c$$
  * css
  * realStyle
