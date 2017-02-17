@@ -16,9 +16,9 @@
  * [get](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#get)
 
 * [Styling](https://github.com/smrsan76/SnakeJS/wiki/Styling)
- * c$$
- * css
- * realStyle
+ * [c$$](https://github.com/smrsan76/SnakeJS/wiki/Styling#c)
+ * [css](https://github.com/smrsan76/SnakeJS/wiki/Styling#css)
+ * [realStyle](https://github.com/smrsan76/SnakeJS/wiki/Styling#realstyle)
 * Working with classes & attributes
  * attr
  * toggleAttr
