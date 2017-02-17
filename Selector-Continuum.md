@@ -125,7 +125,7 @@ var div = S("$NEW","div"); //Instead of >> document.createElement("div");
 var arr = S("$Arr"); //Instead of >> [] OR new Array()
 ```
 
-## What will have taught in the next page:
+## What will have learned in the next page:
 * removing elements
 * appendChild
 * before
