@@ -126,12 +126,12 @@ var arr = S("$Arr"); //Instead of >> [] OR new Array()
 ```
 
 ## What will have learned in the next page:
-* removing elements
-* appendChild
-* before
-* after
-* html
-* text
-* val
-* each
-* get
+* [removing elements](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#removing-elements)
+* [appendChild](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#appendchild)
+* [before](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#before)
+* [after](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#after)
+* [html](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#html)
+* [text](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#text)
+* [val](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#val)
+* [each](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#each)
+* [get](https://github.com/smrsan76/SnakeJS/wiki/Basic-Functions#get)
