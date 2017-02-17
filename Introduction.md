@@ -16,14 +16,5 @@ You could learn it so easier if you have learned about HTML, CSS, and JavaScript
 > Note: This website is not completed, yet.
 
 ## What will have learned in the next page:
-* How to use the selector function
-* Commands
-* remove()
-* appendChild()
-* before()
-* after()
-* html()
-* text()
-* val()
-* each()
-* get()
+* [How to use the selector function](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#how-to-use-selector-function)
+* [Commands](https://github.com/smrsan76/SnakeJS/wiki/Selector-Continuum#commands)
