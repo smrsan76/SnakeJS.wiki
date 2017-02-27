@@ -19,8 +19,8 @@
  * [c$$](https://github.com/smrsan76/SnakeJS/wiki/Styling#c)
  * [css](https://github.com/smrsan76/SnakeJS/wiki/Styling#css)
  * [realStyle](https://github.com/smrsan76/SnakeJS/wiki/Styling#realstyle)
-* Working with classes & attributes
- * attr
+* [Working with classes & attributes](https://github.com/smrsan76/SnakeJS/wiki/Working-with-classes-&-attributes)
+ * [attr](https://github.com/smrsan76/SnakeJS/wiki/Working-with-classes-&-attributes#attr)
  * toggleAttr
  * addClass
  * removeClass
